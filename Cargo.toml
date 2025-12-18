@@ -1,0 +1,12 @@
+[package]
+name = "whos-that-pokemon"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.9.2"
+serde = "1.0.228"
+anyhow = "1.0.100"
+rascii_art = "0.4.5"
+reqwest = {version = "0.12.23", features = ["json"]}
+tokio = {version = "1.47.1", features=["rt-multi-thread", "macros"]}
